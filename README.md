@@ -1,0 +1,1 @@
+My personal AI assistant Android application project
